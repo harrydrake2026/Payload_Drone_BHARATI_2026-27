@@ -1,0 +1,14 @@
+{
+  "log_filename": "YYYYMMDD_aircraft_test-id_flight-n.bin",
+  "date": "YYYY-MM-DD",
+  "aircraft_id": "",
+  "test_id": "",
+  "flight_number": null,
+  "aircraft_configuration": "",
+  "payload_mass_kg": null,
+  "firmware_version": "",
+  "firmware_git_hash": "",
+  "param_file": "params/unloaded.param",
+  "param_file_sha256": "",
+  "pilot_notes": ""
+}

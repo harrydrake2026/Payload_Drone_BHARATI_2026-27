@@ -1,0 +1,112 @@
+# Shared Aircraft Model Parameters (Common Foundation H.3 / Milestone M3)
+# Owner: Track 1 (Flight Control and Embedded Software)
+# Populated from measurements by Track 1 (inertia/motor), Track 2 (filter/delays), Track 3 (sensors).
+# STRICT SI UNITS ONLY. Leave null until measured and verified.
+
+metadata:
+  aircraft_name: ""
+  version: "0.1.0"
+  last_updated: ""
+  notes: ""
+
+geometry:
+  arm_length_m: null
+  rotor_count: 4
+  frame_layout: "X"
+
+configurations:
+  unloaded:
+    mass_kg:
+      nominal: null
+      uncertainty_plus_minus: null
+    inertia_kgm2:
+      Jxx:
+        nominal: null
+        min: null
+        max: null
+      Jyy:
+        nominal: null
+        min: null
+        max: null
+      Jzz:
+        nominal: null
+        min: null
+        max: null
+    cg_offset_body_frd_m:
+      x: null
+      y: null
+      z: null
+
+  payload_50pct:
+    payload_mass_kg: null
+    mass_kg:
+      nominal: null
+      uncertainty_plus_minus: null
+    inertia_kgm2:
+      Jxx:
+        nominal: null
+        min: null
+        max: null
+      Jyy:
+        nominal: null
+        min: null
+        max: null
+      Jzz:
+        nominal: null
+        min: null
+        max: null
+    cg_offset_body_frd_m:
+      x: null
+      y: null
+      z: null
+
+  payload_100pct:
+    payload_mass_kg: null
+    mass_kg:
+      nominal: null
+      uncertainty_plus_minus: null
+    inertia_kgm2:
+      Jxx:
+        nominal: null
+        min: null
+        max: null
+      Jyy:
+        nominal: null
+        min: null
+        max: null
+      Jzz:
+        nominal: null
+        min: null
+        max: null
+    cg_offset_body_frd_m:
+      x: null
+      y: null
+      z: null
+
+propulsion_and_actuators:
+  nominal_battery_voltage_V: null
+  motor_time_constant_tau_m_s:
+    nominal: null
+    min: null
+    max: null
+  thrust_coefficient_Ct_N: null
+  torque_coefficient_Cq_Nm: null
+  max_roll_torque_Nm: null
+  max_pitch_torque_Nm: null
+  max_yaw_torque_Nm: null
+  max_total_thrust_N: null
+  hover_throttle_norm:
+    unloaded: null
+    payload_100pct: null
+
+delays_and_filtering:
+  control_loop_rate_hz: 400
+  sensor_and_filter_group_delay_s:
+    nominal: null
+    max: null
+  esc_and_compute_delay_s:
+    nominal: null
+    max: null
+  total_loop_delay_Td_s:
+    nominal: null
+    max: null

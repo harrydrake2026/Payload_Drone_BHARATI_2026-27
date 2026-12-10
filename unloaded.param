@@ -1,0 +1,52 @@
+# ArduCopter Parameter File - Configuration: UNLOADED (0% Payload)
+# Aircraft: 
+# Date: 
+# Firmware: 
+# Note: Populate from baseline SITL / bench / AutoTune export.
+
+# --- Gyro & Filter Parameters (Track 1 / Track 2) ---
+INS_GYRO_FILTER,
+INS_HNTCH_ENABLE,
+INS_HNTCH_FREQ,
+INS_HNTCH_BW,
+
+# --- Attitude Outer Loop ---
+ATC_ANG_RLL_P,
+ATC_ANG_PIT_P,
+ATC_ANG_YAW_P,
+
+# --- Roll Rate Inner Loop ---
+ATC_RAT_RLL_P,
+ATC_RAT_RLL_I,
+ATC_RAT_RLL_D,
+ATC_RAT_RLL_FF,
+ATC_RAT_RLL_IMAX,
+ATC_RAT_RLL_FLTT,
+ATC_RAT_RLL_FLTE,
+ATC_RAT_RLL_FLTD,
+
+# --- Pitch Rate Inner Loop ---
+ATC_RAT_PIT_P,
+ATC_RAT_PIT_I,
+ATC_RAT_PIT_D,
+ATC_RAT_PIT_FF,
+ATC_RAT_PIT_IMAX,
+ATC_RAT_PIT_FLTT,
+ATC_RAT_PIT_FLTE,
+ATC_RAT_PIT_FLTD,
+
+# --- Yaw Rate Inner Loop ---
+ATC_RAT_YAW_P,
+ATC_RAT_YAW_I,
+ATC_RAT_YAW_D,
+ATC_RAT_YAW_FF,
+ATC_RAT_YAW_IMAX,
+ATC_RAT_YAW_FLTT,
+ATC_RAT_YAW_FLTE,
+ATC_RAT_YAW_FLTD,
+
+# --- Thrust / Vertical ---
+MOT_THST_HOVER,
+PSC_ACCZ_P,
+PSC_ACCZ_I,
+PSC_ACCZ_D,
